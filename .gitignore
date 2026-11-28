@@ -1,0 +1,71 @@
+# --- Media: local only, never pushed ----------------------------------
+# Video and audio stay on disk in this folder structure but out of git
+# (GitHub rejects files over 100 MB and repos bloat fast). Back them up
+# separately. Patterns are case-insensitive so IMG_1234.MOV is caught
+# on any OS, not just macOS.
+
+# Video (also covers the .webm viewing copies made by make_previews.py)
+*.[mM][oO][vV]
+*.[mM][pP]4
+*.[mM]4[vV]
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+*.[mM][xX][fF]
+*.[mM][tT][sS]
+*.[mM]2[tT][sS]
+*.[bB][rR][aA][wW]
+*.[rR]3[dD]
+*.[wW][eE][bB][mM]
+*.3[gG][pP]
+*.[fF][lL][vV]
+*.[hH][eE][vV][cC]
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
+*.[wW][mM][vV]
+
+# Audio
+*.[wW][aA][vV]
+*.[mM][pP]3
+*.[mM]4[aA]
+*.[aA][aA][cC]
+*.[fF][lL][aA][cC]
+*.[aA][iI][fF]
+*.[aA][iI][fF][fF]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
+*.[cC][aA][fF]
+*.[wW][mM][aA]
+
+# Images (thumbnails, graphics, photos) - local only
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[gG][iI][fF]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[wW][eE][bB][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[bB][mM][pP]
+*.[pP][sS][dD]
+*.[rR][aA][wW]
+*.[dD][nN][gG]
+*.[sS][vV][gG]
+
+# draft-edit outputs (contain absolute local paths) - regenerated on demand
+episodes/*/edit/
+
+# Analysis cache (contact sheets, transcripts) - regenerated on demand
+.cache/
+
+# Resolve / editor byproducts
+*.drp
+CacheClip/
+.gallery/
+*.lck
+
+# OS / tooling
+.DS_Store
+__pycache__/
+*.pyc
+.claude/settings.local.json
