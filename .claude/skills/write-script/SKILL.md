@@ -17,6 +17,8 @@ straight from a screen or teleprompter, which then drives the edit.
   - `channel/about.md`: audience, positioning, what the channel is and isn't.
   - `channel/style-guide.md`: voice, tone, banned phrases, recurring segments, intro/outro wording.
   - `channel/episode-log.md`: past episodes, so you can call back to them and avoid repeating them.
+  - `channel/ideas.md`: the ideas backlog. If the episode comes from an idea there, use its angle
+    and notes, and move it to the *In progress* table.
   - `episodes/<ep-id>/research.md` if it exists.
 
 ## Workflow

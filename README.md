@@ -19,6 +19,7 @@ thebasiclifter/
 ├── channel/                    Who we are and how we sound. Read by every skill.
 │   ├── about.md                Audience, niche, positioning  ← fill this in first
 │   ├── style-guide.md          Voice, structure, editing conventions
+│   ├── ideas.md                Backlog of future episode ideas
 │   └── episode-log.md          Published episodes (for callbacks and avoiding repeats)
 │
 ├── episodes/                   One folder per episode
@@ -45,7 +46,14 @@ thebasiclifter/
 │   ├── sfx/
 │   └── graphics/               Logos, lower thirds, thumbnails
 │
+├── shorts/                     Vertical short-form videos, one folder per batch
+│   └── batch-01/
+│       ├── plan.json           the cuts, text and music for each short
+│       ├── shorts.md           titles, captions, hashtags, pre-posting checks
+│       └── *.mp4               rendered shorts (local only)
+│
 ├── tools/new-episode.sh        Create the next episode folder
+├── tools/render_shorts.py      Render shorts from a plan.json (crop/fit to 9:16, timers, rep counters, music)
 └── .claude/skills/             Claude Code skills (see below)
 ```
 

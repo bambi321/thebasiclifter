@@ -1,21 +1,20 @@
 ---
 name: catalog-clips
-description: Analyse new video clips, rename them descriptively, and file each one in its own folder with a searchable metadata .md and a playable WebM viewing copy (with audio). Use when the user adds or AirDrops footage into library/clips/ or an episode's clips/ folder and wants it organised, renamed, catalogued, tagged or described, or asks to find a specific clip ("the one where I…", "do I have footage of…").
+description: Analyse new video clips, rename them descriptively, and file each one in its own folder with a searchable metadata .md. Use when the user adds or AirDrops footage into library/clips/ or an episode's clips/ folder and wants it organised, renamed, catalogued, tagged or described, or asks to find a specific clip ("the one where I…", "do I have footage of…").
 ---
 
 # Catalogue clips
 
 Every clip in `library/clips/<category>/` gets **its own folder**, named with the clip name, which
-holds three files:
+holds the original and its metadata:
 
 ```
 library/clips/training/2026-11-24_snatch_5kg-plates_vertical_01/
 ├── 2026-11-24_snatch_5kg-plates_vertical_01.mov    original (master, used by Resolve)
-├── 2026-11-24_snatch_5kg-plates_vertical_01.md     metadata: what happens and when
-└── 2026-11-24_snatch_5kg-plates_vertical_01.webm   viewing copy: plays in a browser, with audio
+└── 2026-11-24_snatch_5kg-plates_vertical_01.md     metadata: what happens and when
 ```
 
-The `.md` is tracked in git, but the `.mov` and `.webm` are not, so the `.md` files are the
+The `.md` is tracked in git, but the `.mov` is not, so the `.md` files are the
 permanent, searchable record of the footage. The same layout applies to `episodes/*/clips/` if the
 user asks for those to be catalogued.
 
@@ -61,7 +60,6 @@ has a camera-style name (`IMG_1234.MOV`, `C0042.MP4`), or has no `.md` beside it
 ```markdown
 ---
 clip: <name>.<ext>
-viewing_copy: <name>.webm
 original_name: <camera file name>
 recorded: YYYY-MM-DD HH:MM (local)
 duration: m:ss
@@ -93,23 +91,31 @@ tags: [<lift>, <style e.g. technique/heavy/pause>, <orientation>, <angle>, <nota
 (about ±1 s). Longer ranges are approximate. -->
 ```
 
-7. **Make the viewing copy:**
-   `python3 .claude/skills/draft-edit/scripts/make_previews.py <category>/<name>`.
-   This writes `<name>.webm` beside the original: 720p VP9 with Opus audio, and HDR converted to SDR
-   so it doesn't look washed out. The user reviews it in a browser (Chrome or Firefox). VS Code's
-   built-in player shows the video but no audio. Up-to-date copies are
-   skipped. You can pass the whole category folder to process several clips in one run.
-8. **Verify.** Each clip folder should contain exactly `<name>.<ext>`, `<name>.md` and
-   `<name>.webm`, and the `.webm` should have a video stream and an audio stream
-   (`ffprobe -v error -show_entries stream=codec_type -of csv=p=0 <name>.webm`).
+7. **Transcribe clips with speech** (talking head, to-camera narration). Gym clips don't need this.
+   whisper.cpp runs locally with the model at `~/.cache/whisper-cpp/ggml-large-v3-turbo-q5_0.bin`:
+   ```sh
+   ffmpeg -loglevel error -y -i <clip> -vn -ac 1 -ar 16000 -c:a pcm_s16le <scratchpad>/<name>.wav
+   whisper-cli -m ~/.cache/whisper-cpp/ggml-large-v3-turbo-q5_0.bin -f <scratchpad>/<name>.wav -l en -osrt -of <scratchpad>/<name> -np
+   ```
+   - Fix obvious mishearings (e.g. "man's fear" → "manosphere", "cleaner jerk" → "clean and
+     jerk", lowercase "i" → "I"). Then save the result as `<name>.srt` in the clip folder. It
+     imports straight into Resolve and YouTube as subtitles.
+   - In the `.md`, add `subtitles: <name>.srt` to the frontmatter and two extra sections. A
+     **Script coverage** table maps the transcript to the sections of the episode's `script.md`
+     (hook, intro, pillars, outro), noting restarts and false starts. A **Narration** table holds
+     every line with its `m:ss` time.
+   - Name and describe takes by what's said, e.g. `pilot-hook-takes`, `pilot-full-run`,
+     `mic-test`.
+   - If the model file is missing, ask the user before downloading it (~550 MB, from
+     huggingface.co/ggerganov/whisper.cpp).
+8. **Verify.** Each clip folder should contain `<name>.<ext>` and `<name>.md`, plus `<name>.srt`
+   for transcribed clips.
 9. **Report** a table of old name → clip folder with a one-line description, plus anything ambiguous
    the user should confirm (e.g. total weight, or an unclear section).
 
 ## Rules
 
 - Never delete, overwrite or re-encode the original. Only move or rename it, with `mv -n`.
-- The `.webm` is a disposable viewing copy. Never use it in an edit, because `draft-edit` points at
-  the original.
 - If a `.md` already exists, update it instead of replacing it. The user may have edited it (e.g.
   added the bar weight).
 - Moving a clip invalidates its analysis cache entry, which is harmless. It's re-analysed on the

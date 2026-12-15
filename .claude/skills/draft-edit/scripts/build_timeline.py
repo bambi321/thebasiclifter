@@ -186,6 +186,8 @@ class Builder:
             asset = self.asset_for(item["file"])
             src_start, dur = self.clip_times(item, asset, fd)
             at = snap(item["at"], fd) if item.get("at") is not None else cursor
+            if abs(at - cursor) <= fd:  # absorb frame-rounding drift from snapping in/out points
+                at = cursor
             if at < cursor:
                 sys.exit(f"main clip {item['file']} at {float(at)}s overlaps the previous main clip (ends {float(cursor)}s)")
             if at > cursor:
