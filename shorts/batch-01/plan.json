@@ -1,0 +1,455 @@
+{
+  "batch": "batch-01",
+  "source_session": "2026-12-22 snatch + clean and jerk",
+  "notes": "No music: add trending audio in the app. Slow-mo is 0.5x so the 60 fps source plays at a true 30 fps. Captions type on (set \"type\": 0 for static); tags fade in per character; each short fades to black at the end.",
+  "shorts": [
+    {
+      "id": "01-snatch-top-set-slowmo",
+      "theme": "impressive lifts",
+      "thumbnail": {
+        "text": "MY TOP\nSNATCH\nIN SLOW MO"
+      },
+      "segments": [
+        {
+          "clip": "2026-12-22_snatch_two-10kg-plates_vertical_06",
+          "in": 108.5,
+          "out": 113.4,
+          "layout": "native",
+          "text": [
+            {
+              "text": "TOP SNATCH\nOF THE DAY",
+              "size": 110,
+              "y": "h*0.58"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_two-10kg-plates_vertical_06",
+          "in": 109.5,
+          "out": 112.5,
+          "layout": "native",
+          "speed": 0.5,
+          "text": [
+            {
+              "text": "CURRENT BEST\n60 KG (132 LB)",
+              "size": 110,
+              "y": "h*0.58",
+              "start": 1.0
+            },
+            {
+              "text": "0.5x",
+              "style": "tag"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_two-10kg-plates_vertical_06",
+          "in": 127.5,
+          "out": 131.8,
+          "layout": "native",
+          "text": [
+            {
+              "text": "AND AGAIN",
+              "size": 110,
+              "y": "h*0.58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-clean-heavy-slowmo",
+      "theme": "impressive lifts",
+      "thumbnail": {
+        "text": "HEAVIEST\nCLEANS\nOF THE DAY"
+      },
+      "segments": [
+        {
+          "clip": "2026-12-22_clean_ramping_vertical_07",
+          "in": 227.5,
+          "out": 232.0,
+          "layout": "native",
+          "text": [
+            {
+              "text": "HEAVIEST CLEANS\nOF THE DAY",
+              "size": 100,
+              "y": "h*0.58"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_clean_ramping_vertical_07",
+          "in": 227.9,
+          "out": 230.9,
+          "layout": "native",
+          "speed": 0.5,
+          "text": [
+            {
+              "text": "0.5x",
+              "style": "tag"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_clean_ramping_vertical_07",
+          "in": 250.5,
+          "out": 256.2,
+          "layout": "native",
+          "text": [
+            {
+              "text": "CLEAN & JERK BEST\n90 KG (198 LB)",
+              "size": 100,
+              "y": "h*0.58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-snatch-same-groove",
+      "theme": "form control",
+      "thumbnail": {
+        "text": "SAME\nGROOVE.\nEVERY REP."
+      },
+      "segments": [
+        {
+          "clip": "2026-12-22_snatch_two-10kg-plates_vertical_06",
+          "in": 109.2,
+          "out": 113.4,
+          "layout": "native",
+          "text": [
+            {
+              "text": "SAME GROOVE.\nEVERY REP.",
+              "size": 110,
+              "y": "h*0.58"
+            },
+            {
+              "text": "REP 1",
+              "size": 100,
+              "y": "h*0.73"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_two-10kg-plates_vertical_06",
+          "in": 118.3,
+          "out": 122.5,
+          "layout": "native",
+          "text": [
+            {
+              "text": "SAME GROOVE.\nEVERY REP.",
+              "size": 110,
+              "y": "h*0.58",
+              "type": 0
+            },
+            {
+              "text": "REP 2",
+              "size": 100,
+              "y": "h*0.73"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_two-10kg-plates_vertical_06",
+          "in": 127.3,
+          "out": 131.8,
+          "layout": "native",
+          "text": [
+            {
+              "text": "SAME GROOVE.\nEVERY REP.",
+              "size": 110,
+              "y": "h*0.58",
+              "type": 0
+            },
+            {
+              "text": "REP 3",
+              "size": 100,
+              "y": "h*0.73"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04-overhead-control",
+      "theme": "form control",
+      "thumbnail": {
+        "text": "OWN THE\nLOCKOUT"
+      },
+      "segments": [
+        {
+          "clip": "2026-12-22_clean-and-jerk_10kg-plates_vertical_08",
+          "in": 114.0,
+          "out": 130.8,
+          "layout": "native",
+          "text": [
+            {
+              "text": "JERK IT. THEN\nOWN THE LOCKOUT.",
+              "size": 96,
+              "y": "h*0.58"
+            },
+            {
+              "text": "3 DIPS UNDER THE BAR",
+              "size": 72,
+              "y": "h*0.73",
+              "start": 4.5,
+              "end": 15.5
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_clean-jerk-overhead-squat_10kg-plates_vertical_09",
+          "in": 7.5,
+          "out": 22.5,
+          "layout": "native",
+          "text": [
+            {
+              "text": "CLEAN + JERK +\nOVERHEAD SQUAT",
+              "size": 100,
+              "y": "h*0.58"
+            },
+            {
+              "text": "CLEAN",
+              "size": 100,
+              "y": "h*0.73",
+              "start": 0.8,
+              "end": 5.3
+            },
+            {
+              "text": "JERK",
+              "size": 100,
+              "y": "h*0.73",
+              "start": 5.3,
+              "end": 10.3
+            },
+            {
+              "text": "OVERHEAD SQUAT",
+              "size": 100,
+              "y": "h*0.73",
+              "start": 10.3,
+              "end": 14.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05-empty-bar-warm-up",
+      "theme": "warm-ups",
+      "thumbnail": {
+        "text": "MY OLYMPIC\nLIFTING\nWARM-UP"
+      },
+      "segments": [
+        {
+          "clip": "2026-12-22_snatch_empty-bar-warm-up_vertical_01",
+          "in": 29.0,
+          "out": 41.0,
+          "layout": "native",
+          "speed": 2,
+          "text": [
+            {
+              "text": "OLYMPIC LIFTING\nWARM-UP",
+              "size": 100,
+              "y": "h*0.58"
+            },
+            {
+              "text": "1. SIT IN THE BOTTOM",
+              "size": 76,
+              "y": "h*0.73"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_empty-bar-warm-up_vertical_01",
+          "in": 47.5,
+          "out": 61.5,
+          "layout": "native",
+          "speed": 1.5,
+          "text": [
+            {
+              "text": "2. EMPTY BAR OVERHEAD",
+              "size": 74,
+              "y": "h*0.73"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_empty-bar-warm-up_vertical_01",
+          "in": 71.0,
+          "out": 81.0,
+          "layout": "native",
+          "text": [
+            {
+              "text": "3. OVERHEAD SQUAT + HOLD",
+              "size": 70,
+              "y": "h*0.73"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06-snatch-warm-up-ramp",
+      "theme": "warm-ups",
+      "thumbnail": {
+        "text": "HOW I\nRAMP UP\nTO A HEAVY\nSNATCH"
+      },
+      "segments": [
+        {
+          "clip": "2026-12-22_snatch_empty-bar-warm-up_vertical_01",
+          "in": 68.0,
+          "out": 78.0,
+          "layout": "native",
+          "speed": 1.5,
+          "text": [
+            {
+              "text": "HOW I RAMP UP TO\nA HEAVY SNATCH",
+              "size": 92,
+              "y": "h*0.58"
+            },
+            {
+              "text": "1. EMPTY BAR",
+              "size": 90,
+              "y": "h*0.73"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_10kg-plates_vertical_02",
+          "in": 176.0,
+          "out": 181.5,
+          "layout": "native",
+          "text": [
+            {
+              "text": "2. 10 KG PLATES",
+              "size": 82,
+              "y": "h*0.73"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_10kg-plus-5kg-plates_vertical_04",
+          "in": 62.5,
+          "out": 67.5,
+          "layout": "native",
+          "text": [
+            {
+              "text": "3. 10 + 5 KG PLATES",
+              "size": 82,
+              "y": "h*0.73"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_two-10kg-plates_vertical_06",
+          "in": 109.2,
+          "out": 113.4,
+          "layout": "native",
+          "text": [
+            {
+              "text": "4. TWO 10S A SIDE",
+              "size": 90,
+              "y": "h*0.73"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07-rate-my-snatch",
+      "theme": "asking for tips",
+      "thumbnail": {
+        "text": "WHAT WOULD\nYOU FIX?"
+      },
+      "segments": [
+        {
+          "clip": "2026-12-22_snatch_10kg-plates_vertical_03",
+          "in": 17.0,
+          "out": 21.5,
+          "layout": "native",
+          "text": [
+            {
+              "text": "2 YEARS SELF-TAUGHT.\nWHAT WOULD YOU FIX?",
+              "size": 84,
+              "y": "h*0.58"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_10kg-plates_vertical_03",
+          "in": 18.2,
+          "out": 20.2,
+          "layout": "native",
+          "speed": 0.5,
+          "text": [
+            {
+              "text": "0.5x",
+              "style": "tag"
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_snatch_10kg-plates_vertical_03",
+          "in": 23.8,
+          "out": 27.5,
+          "layout": "native",
+          "text": [
+            {
+              "text": "ONE CUE IN THE COMMENTS.\nI'LL TRY THE BEST ONE.",
+              "size": 68,
+              "y": "h*0.58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08-fix-my-clean",
+      "theme": "asking for tips",
+      "thumbnail": {
+        "text": "FRONT SQUAT\n120 KG.\nCLEAN 90.\nWHY?"
+      },
+      "segments": [
+        {
+          "clip": "2026-12-22_clean_ramping_vertical_07",
+          "in": 235.5,
+          "out": 242.0,
+          "layout": "native",
+          "text": [
+            {
+              "text": "FRONT SQUAT: 120 KG (265 LB)\nCLEAN: ~90 KG (198 LB)",
+              "size": 62,
+              "y": "h*0.58",
+              "end": 3.8
+            },
+            {
+              "text": "SO WHAT'S HOLDING\nMY CLEAN BACK?",
+              "size": 110,
+              "y": "h*0.58",
+              "start": 3.8
+            }
+          ]
+        },
+        {
+          "clip": "2026-12-22_clean_ramping_vertical_07",
+          "in": 236.0,
+          "out": 239.5,
+          "layout": "native",
+          "speed": 0.5,
+          "text": [
+            {
+              "text": "TECHNIQUE OR STRENGTH?\nTELL ME WHAT YOU SEE.",
+              "size": 76,
+              "y": "h*0.58",
+              "start": 1.5
+            },
+            {
+              "text": "0.5x",
+              "style": "tag"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
